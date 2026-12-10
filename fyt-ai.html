@@ -1,0 +1,262 @@
+```html
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DYF 1.0 — Интеллект нового поколения</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #07090e;
+      color: #e2e8f0;
+    }
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    /* Тонкая сетка на фоне в духе инженерных систем */
+    .bg-tech-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(37, 99, 235, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(37, 99, 235, 0.06) 1px, transparent 1px);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#07090e] text-slate-200 overflow-x-hidden selection:bg-blue-600 selection:text-white">
+
+  <!-- Навигационная шапка -->
+  <header class="sticky top-0 z-40 bg-[#07090e]/85 backdrop-blur-lg border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Логотип с фирменным Плюсиком -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-full bg-blue-600/20 border border-blue-500/40 flex items-center justify-center text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+            <path d="M12 5v14M5 12h14" />
+          </svg>
+        </div>
+        <span class="text-lg font-bold tracking-tight text-white">DYF</span>
+        <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-950 text-blue-400 border border-blue-500/30">1.0</span>
+      </a>
+
+      <!-- Ссылки навигации -->
+      <nav class="hidden md:flex items-center gap-8 text-sm text-slate-400">
+        <a href="#features" class="hover:text-white transition">Возможности</a>
+        <a href="#specs" class="hover:text-white transition">Архитектура</a>
+        <a href="#faq" class="hover:text-white transition">Вопросы</a>
+      </nav>
+
+      <!-- Кнопка перехода в чат -->
+      <div class="flex items-center gap-3">
+        <a
+          href="index.html"
+          class="px-4 py-2 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-medium transition shadow-lg shadow-blue-600/20 flex items-center gap-1.5"
+        >
+          <span>Начать</span>
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Главный экран (Hero Section) -->
+  <section class="relative bg-tech-grid pt-14 pb-20 sm:pt-24 sm:pb-28 border-b border-white/5">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-6">
+      <!-- Бейдж версии -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0e1422] border border-blue-500/30 text-xs font-medium text-blue-300">
+        <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+        <span>DYF 1.0 • Потоковая генерация кода и текста</span>
+      </div>
+
+      <!-- Заголовок -->
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
+        Создавайте сайты и код <br class="hidden sm:block">
+        вместе с <span class="text-blue-500">DYF 1.0</span>
+      </h1>
+
+      <!-- Подзаголовок -->
+      <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-400 leading-relaxed">
+        Быстрый интеллектуальный ассистент с минималистичным интерфейсом, моментальным потоковым выводом ответов и автоматической сборкой готовых HTML-файлов в один клик.
+      </p>
+
+      <!-- Кнопки -->
+      <div class="pt-3 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+        <a
+          href="index.html"
+          class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-sm sm:text-base font-semibold transition shadow-xl shadow-blue-600/25 flex items-center justify-center gap-2"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+            <path d="M12 5v14M5 12h14" />
+          </svg>
+          <span>Начать</span>
+        </a>
+        <a
+          href="#specs"
+          class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-[#111622] hover:bg-[#171e2e] border border-white/10 text-slate-200 text-sm sm:text-base font-medium transition"
+        >
+          Техническая база
+        </a>
+      </div>
+
+      <!-- Мини-карточки характеристик -->
+      <div class="pt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-3xl mx-auto text-left">
+        <div class="p-4 rounded-2xl bg-[#0d111a] border border-white/5">
+          <div class="text-xs text-slate-500">Лимит ответа</div>
+          <div class="text-lg sm:text-xl font-bold text-white mt-0.5">2048 <span class="text-xs font-normal text-blue-400">токенов</span></div>
+        </div>
+        <div class="p-4 rounded-2xl bg-[#0d111a] border border-white/5">
+          <div class="text-xs text-slate-500">Экспорт</div>
+          <div class="text-lg sm:text-xl font-bold text-white mt-0.5">.HTML <span class="text-xs font-normal text-blue-400">в 1 клик</span></div>
+        </div>
+        <div class="p-4 rounded-2xl bg-[#0d111a] border border-white/5">
+          <div class="text-xs text-slate-500">История</div>
+          <div class="text-lg sm:text-xl font-bold text-white mt-0.5">Облако <span class="text-xs font-normal text-blue-400">+ профиль</span></div>
+        </div>
+        <div class="p-4 rounded-2xl bg-[#0d111a] border border-white/5">
+          <div class="text-xs text-slate-500">Режим вывода</div>
+          <div class="text-lg sm:text-xl font-bold text-white mt-0.5">Stream <span class="text-xs font-normal text-blue-400">реал-тайм</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Раздел возможностей -->
+  <section id="features" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+      <div class="text-xs font-semibold uppercase tracking-widest text-blue-400">Возможности платформы</div>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white">Всё, что нужно для быстрой работы</h2>
+      <p class="text-sm sm:text-base text-slate-400">
+        Продуманный набор инструментов для разработчиков, студентов и создателей веб-проектов.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Карточка 1 -->
+      <div class="p-6 rounded-3xl bg-[#0d111a] border border-white/10 hover:border-blue-500/40 transition space-y-4">
+        <div class="w-11 h-11 rounded-2xl bg-blue-600/15 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-lg">
+          +
+        </div>
+        <h3 class="text-lg font-semibold text-white">Мгновенное скачивание HTML</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Когда DYF 1.0 генерирует разметку веб-страницы, система автоматически формирует прямую ссылку для скачивания готового <code class="text-blue-300">.html</code> файла на ваше устройство.
+        </p>
+      </div>
+
+      <!-- Карточка 2 -->
+      <div class="p-6 rounded-3xl bg-[#0d111a] border border-white/10 hover:border-blue-500/40 transition space-y-4">
+        <div class="w-11 h-11 rounded-2xl bg-blue-600/15 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-lg">
+          =
+        </div>
+        <h3 class="text-lg font-semibold text-white">Аккаунты и облачные чаты</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Регистрируйтесь по электронной почте, сохраняйте все переписки в удобной боковой панели и возвращайтесь к своим проектам с любого устройства.
+        </p>
+      </div>
+
+      <!-- Карточка 3 -->
+      <div class="p-6 rounded-3xl bg-[#0d111a] border border-white/10 hover:border-blue-500/40 transition space-y-4">
+        <div class="w-11 h-11 rounded-2xl bg-blue-600/15 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-lg">
+          ⚡
+        </div>
+        <h3 class="text-lg font-semibold text-white">Контроль цикла токенов</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Оптимизированный объём генерации до 2048 токенов за запрос с точным уведомлением о времени сброса лимита, если диалог получился слишком длинным.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Архитектура и технические детали -->
+  <section id="specs" class="py-20 sm:py-24 bg-[#0a0d15] border-y border-white/5">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      <div class="space-y-5">
+        <div class="text-xs font-semibold uppercase tracking-widest text-blue-400">Техническая база</div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white leading-tight">
+          Создан для скорости и чистого кода
+        </h2>
+        <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+          DYF 1.0 использует высокоскоростной потоковый движок генерации, который мгновенно отрисовывает каждый токен ответа. Никакого долгого ожидания загрузки страницы — результат виден с первой секунды.
+        </p>
+        <ul class="space-y-3 text-sm text-slate-300">
+          <li class="flex items-center gap-3">
+            <span class="w-5 h-5 rounded-full bg-blue-600/20 text-blue-400 flex items-center justify-center text-xs font-bold">+</span>
+            <span>Интеллектуальный парсер блоков <code class="text-blue-300">&lt;html&gt;</code> с генерацией Blob-ссылки</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="w-5 h-5 rounded-full bg-blue-600/20 text-blue-400 flex items-center justify-center text-xs font-bold">+</span>
+            <span>Адаптивный мобильный и десктопный интерфейс без лишних элементов</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="w-5 h-5 rounded-full bg-blue-600/20 text-blue-400 flex items-center justify-center text-xs font-bold">+</span>
+            <span>Уведомление о точном времени сброса токенов при достижении порога 2048</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Блок примера кода -->
+      <div class="rounded-3xl bg-[#0c0f17] border border-white/10 overflow-hidden shadow-2xl">
+        <div class="px-4 py-3 bg-[#121724] border-b border-white/5 flex items-center justify-between">
+          <span class="text-xs font-mono-code text-blue-400">dyf-1.0-config.js</span>
+          <span class="text-[11px] text-slate-500">Конфигурация ядра</span>
+        </div>
+        <pre class="p-5 text-xs sm:text-sm font-mono-code text-slate-300 overflow-x-auto leading-relaxed"><code>const DYF_CONFIG = {
+  assistantName: "DYF 1.0",
+  maxCompletionTokens: 2048,
+  streaming: true,
+  autoHtmlExport: true,
+  theme: "midnight-blue",
+  cloudHistory: "enabled"
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Часто задаваемые вопросы -->
+  <section id="faq" class="py-16 sm:py-20">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-6">
+      <div class="text-center space-y-2 mb-10">
+        <div class="text-xs font-semibold uppercase tracking-widest text-blue-400">FAQ</div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Частые вопросы о DYF 1.0</h2>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[#0e121c] border border-white/5 space-y-2">
+        <h3 class="text-base font-semibold text-white">Как скачать готовый сайт, который написал DYF 1.0?</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Попросите DYF 1.0 создать страницу или игру на HTML. Как только генерация завершится, в шапке блока с кодом появится синяя кнопка <span class="text-blue-400 font-medium">«⬇ Скачать dyf-1.0-site-1.html»</span>.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[#0e121c] border border-white/5 space-y-2">
+        <h3 class="text-base font-semibold text-white">Что происходит, когда заканчиваются 2048 токенов?</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Если ответ достигает лимита 2048 токенов или срабатывает ограничение частоты запросов, сверху появляется информационное уведомление с точным временем, когда токены снова будут доступны.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[#0e121c] border border-white/5 space-y-2">
+        <h3 class="text-base font-semibold text-white">Сохраняются ли мои переписки?</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Да! Откройте левую панельку по кнопке с двумя полосками (<code class="text-blue-300">=</code>), зарегистрируйтесь или войдите по почте — все ваши диалоги будут автоматически сохраняться и отображаться в списке.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал сайта -->
+  <footer class="py-10 border-t border-white/5 bg-[#07090e]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div class="flex items-center gap-2">
+        <span class="w-5 h-5 rounded-full bg-blue-600/20 text-blue-400 flex items-center justify-center font-bold">+</span>
+        <span class="text-slate-300 font-semibold">DYF 1.0</span>
+        <span>— Ваш персональный ИИ-ассистент</span>
+      </div>
+      <div>
+        Разработано для быстрой генерации кода и веб-страниц
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+```
